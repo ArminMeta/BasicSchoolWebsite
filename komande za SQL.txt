@@ -1,0 +1,34 @@
+CREATE DATABASE skola;
+USE skola;
+
+CREATE TABLE korisnici (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    korisnicko_ime VARCHAR(50) NOT NULL UNIQUE,
+    lozinka VARCHAR(255) NOT NULL,
+    ime VARCHAR(100) NOT NULL,
+    prezime VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL
+);
+
+CREATE TABLE vijesti (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    naslov VARCHAR(255) NOT NULL,
+    sadrzaj TEXT NOT NULL,
+    datum DATETIME NOT NULL
+);
+
+CREATE TABLE dokumenti (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    naziv VARCHAR(255) NOT NULL,
+    putanja VARCHAR(255) NOT NULL,
+    tip VARCHAR(50) NOT NULL,
+    datum_upload DATETIME NOT NULL
+);
+
+INSERT INTO korisnici (korisnicko_ime, lozinka, ime, prezime, email) 
+VALUES ('admin', '$2a$12$vSHlvrYm0NazUzRr/DoQrOqmzRw1pJ1f2S0nmnRBe6m2w6Iy.5StW', 'Admin', 'Administrator', 'admin@skola.com');
+
+INSERT INTO vijesti (naslov, sadrzaj, datum) 
+VALUES 
+    ('Početak nove školske godine', 'Nova školska godina počinje 1. septembra.', NOW()),
+    ('Obavještenje o školskim pravilnicima', 'Molimo učenike da se upoznaju sa novim pravilnicima škole.', NOW());

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt - Druga Gimnazija Sarajevo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Druga Gimnazija Sarajevo</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.php">Početna</a></li>
+                    <li><a href="nastava.html">Nastava</a></li>
+                    <li><a href="dokumenti.php">Dokumenti</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="contact">
+            <h2>Kontakt informacije</h2>
+            <p>Možete nas kontaktirati putem sljedećih podataka:</p>
+            <p>Email: <strong>info@drugagimnazija.ba</strong></p>
+            <p>Telefon: <strong>+387 33 123 456</strong></p>
+            <form action="kontakt_form.php" method="post">
+                <label for="name">Ime:</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <label for="message">Poruka:</label>
+                <textarea id="message" name="message" required></textarea>
+                <button type="submit">Pošaljite</button>
+            </form>
+        </section>
+    </main>
+    <style>
+        .contact {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .contact h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #2c3e50;
+        }
+
+        .contact p {
+            font-size: 16px;
+            color: #7f8c8d;
+            margin-bottom: 15px;
+        }
+
+        .contact p strong {
+            color: #2c3e50;
+        }
+
+        .contact form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .contact input[type="text"],
+        .contact input[type="email"],
+        .contact textarea {
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 16px;
+            color: #2c3e50;
+            width: 100%;
+        }
+
+        .contact textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .contact button {
+            padding: 12px 20px;
+            background-color: #3498db;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .contact button:hover {
+            background-color: #2980b9;
+        }
+    </style>
+    <footer>
+        <p>&copy; 2025 Druga Gimnazija Sarajevo</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
